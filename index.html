@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>梁朗浩 · 个人主页与定制简历中心 | AI Agent · AI Infra · AI PM · 后端全栈</title>
+  <meta name="description" content="梁朗浩（华南师范大学 2028 届软件工程）个人技术与产品作品集：影石 Insta360、小红书实习经历，AI Agent & FDE / AI Infra / AI 产品经理 / 后端全栈四个方向定制简历在线阅读与开源项目展示。" />
+  <meta property="og:title" content="梁朗浩 · 个人技术与产品作品集（2028 届）" />
+  <meta property="og:description" content="影石 Insta360 & 小红书实习 | AI Agent & FDE · AI Infra · AI 产品经理 · 后端全栈定制简历与 7 个开源工程项目" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/avatar.jpg" />
+  <meta name="theme-color" content="#0A66C2" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("llh-coastal-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Sticky Coastal Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="梁朗浩个人主页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="14" fill="#0B5CB5"/>
+            <circle cx="32" cy="27" r="12" fill="#FBBF24"/>
+            <path d="M0 40C10 36 18 43 28 39.5C38 36 46 43 56 39.5C59 38.5 62 39 64 40V64H0V40Z" fill="#1E88E5"/>
+            <path d="M0 49C12 46 24 52 38 48.5C48 46 57 49 64 50.5V64H0V49Z" fill="#084282"/>
+            <path d="M0 56C16 53.5 32 58 48 55.5C55 54.5 60 55.5 64 56.5V64H0V56Z" fill="#F6E5C6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">梁朗浩</span>
+          <span class="brand-status"><span class="status-dot"></span>2028 届 · 实习求职中</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="页面分区导航">
+        <a href="#resumes">定制简历</a>
+        <a href="#internships">实习经历</a>
+        <a href="#projects">开源项目</a>
+        <a href="#skills">技术矩阵</a>
+        <a href="#education">教育与荣誉</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="copyShareLinkBtn" class="icon-btn" title="复制当前岗位视角专属分享链接">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+          <span class="btn-label-desktop">分享视角链接</span>
+        </button>
+
+        <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="切换主题">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <span class="btn-label-desktop">深海暮色</span>
+        </button>
+
+        <button type="button" id="headerResumeBtn" class="btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+          </svg>
+          <span>在线预览简历</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sunlit Sky & Ocean Horizon Hero -->
+  <div class="hero-shell">
+    <div class="horizon-sun-decor" aria-hidden="true"></div>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <!-- Left Intro -->
+        <div>
+          <div class="hero-eyebrow">
+            <span class="eyebrow-badge">☀️ 2028 届本科在读</span>
+            <span class="eyebrow-school">华南师范大学（211 / 双一流）· 人工智能学院 · 软件工程</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span>梁朗浩</span>
+            <span class="hero-title-en">Langhao Liang</span>
+          </h1>
+
+          <p id="heroRoleBanner" class="hero-role-banner">
+            AI Agent &amp; FDE · AI Infra · AI 产品经理 · 后端全栈（2028 届实习）
+          </p>
+
+          <p id="heroSummary" class="hero-summary">
+            华南师范大学（211 / 双一流）人工智能学院软件工程本科在读。经历影石 Insta360 与小红书两段核心业务实习，兼具高并发中台底座、生产级 Agent 编排评测、LLM 推理网关与磁盘向量引擎研发，以及从用户痛点洞察到全栈 MVP 落地的 0→1 闭环能力。
+          </p>
+
+          <!-- Key Impact Metrics -->
+          <div id="heroMetrics" class="metrics-strip">
+            <div class="metric-tile">
+              <div class="metric-value">2 段</div>
+              <div class="metric-label">影石 Insta360 &amp; 小红书实习</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-value">7 个</div>
+              <div class="metric-label">开源 AI / Infra / 分布式项目</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-value">-40% / 100ms</div>
+              <div class="metric-label">运营提效与核心链路时延优化</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-value">国三 · 双省一</div>
+              <div class="metric-label">机器人及 AI 大赛 / 数学建模</div>
+            </div>
+          </div>
+
+          <!-- Contact & Links -->
+          <div class="contact-bar">
+            <a class="contact-chip" href="https://github.com/TokaiTeio666" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              <span class="mono">github.com/TokaiTeio666</span>
+            </a>
+
+            <button type="button" id="emailChip" class="contact-chip" title="点击复制邮箱地址">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span id="emailChipText" class="mono">点击复制邮箱</span>
+              <span class="chip-action-hint">复制</span>
+            </button>
+
+            <button type="button" id="phoneChip" class="contact-chip" title="点击显示并复制电话号码">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span id="phoneChipText" class="mono">138 **** 2171</span>
+              <span id="phoneChipHint" class="chip-action-hint">显示并复制</span>
+            </button>
+
+            <span class="contact-chip" style="cursor: default;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>广东 · 广州 / 罗定</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Coastal Profile & Quick Resume Selector -->
+        <aside class="profile-card" aria-label="个人信息与四方向简历速览">
+          <div class="profile-top">
+            <div class="avatar-wrap">
+              <picture>
+                <source srcset="./assets/avatar.webp" type="image/webp" />
+                <img src="./assets/avatar.jpg" alt="梁朗浩证件照" width="300" height="420" />
+              </picture>
+            </div>
+            <div class="profile-meta">
+              <div class="profile-school">华南师范大学（211 / 双一流）</div>
+              <div class="profile-major">人工智能学院 · 软件工程（2024.09 – 2028.06）</div>
+              <div class="profile-tags">
+                <span class="mini-tag">软件设计师（中级）</span>
+                <span class="mini-tag">CET-4 603 / CET-6 526</span>
+                <span class="mini-tag">影石 &amp; 小红书实习</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-resume-header">
+            <span class="quick-resume-title">4 份岗位定制简历（点击名称切换页面视角）</span>
+          </div>
+          <div id="quickResumeList" class="quick-resume-list">
+            <!-- Populated by app.js -->
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Layered Ocean Wave Transition into Warm Sand Canvas -->
+    <div class="ocean-wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none" fill="none">
+        <path d="M0 18C240 42 480 -4 720 18C960 40 1200 2 1440 20V56H0V18Z" fill="var(--wave-top)"/>
+        <path d="M0 30C280 8 540 48 840 26C1100 7 1290 36 1440 28V56H0V30Z" fill="var(--wave-mid)"/>
+        <path d="M0 42C320 28 640 54 960 40C1180 30 1330 44 1440 42V56H0V42Z" fill="var(--wave-sand)"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Main Content on Warm Sand Canvas -->
+  <main class="container">
+    <!-- Global Role Perspective Switcher -->
+    <div class="track-switcher-wrap">
+      <div class="track-switcher-card" role="region" aria-label="岗位视角切换器">
+        <div class="track-switcher-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span>切换岗位视角：</span>
+        </div>
+
+        <div class="track-tabs" role="tablist" aria-label="目标岗位方向">
+          <button type="button" class="track-tab" role="tab" aria-selected="true" data-track-btn="all">🌊 全部概览</button>
+          <button type="button" class="track-tab" role="tab" aria-selected="false" data-track-btn="agent">AI Agent &amp; FDE</button>
+          <button type="button" class="track-tab" role="tab" aria-selected="false" data-track-btn="infra">AI Infra</button>
+          <button type="button" class="track-tab" role="tab" aria-selected="false" data-track-btn="pm">AI 产品经理</button>
+          <button type="button" class="track-tab" role="tab" aria-selected="false" data-track-btn="backend">后端与全栈</button>
+        </div>
+
+        <div class="track-hint">
+          <span>切换后自动匹配对应方向的实习侧重与核心项目</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: 4-Track Tailored Resume Hub -->
+    <section id="resumes" class="section" style="border-top: none; padding-top: 6px;">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Tailored Resumes · 定制简历</div>
+          <h2 class="section-title">四个方向定制简历 PDF（双页完整版）</h2>
+          <p class="section-desc">支持手机 / 微信内置浏览器免下载高清双页在线阅读，也可一键下载原版 PDF。</p>
+        </div>
+      </div>
+
+      <div id="resumeHubGrid" class="resume-grid">
+        <noscript>
+          <p>请启用 JavaScript 查看在线双页预览，或直接下载：<a href="./梁朗浩-AI-Agent与FDE实习-2026.12.31.pdf">AI Agent 与 FDE 简历</a> ｜ <a href="./梁朗浩-AI-Infra实习-2026.12.31.pdf">AI Infra 简历</a> ｜ <a href="./梁朗浩-AI产品经理实习-2026.12.31.pdf">AI 产品经理简历</a> ｜ <a href="./梁朗浩-后端全栈开发实习-2026.12.24.pdf">后端全栈简历</a></p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- Section 2: Internships -->
+    <section id="internships" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Internships · 实习经历</div>
+          <h2 class="section-title">影石 Insta360 &amp; 小红书实习</h2>
+          <p class="section-desc">上方切换岗位方向时，以下实习职责将同步呈现对应岗位的架构、指标或产品拆解视角。</p>
+        </div>
+      </div>
+
+      <div id="internshipList" class="internship-list">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- Section 3: Open-Source Engineering & Product Projects -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Open Source &amp; Systems · 核心项目</div>
+          <h2 class="section-title">7 个端到端系统与 AI 产品项目</h2>
+          <p class="section-desc">涵盖 LLM 推理调度网关、异步 Coding Agent、多租户混合检索 SaaS、C++17 磁盘向量引擎、鸿蒙跨端隐私路由与分布式系统。</p>
+        </div>
+
+        <div class="project-controls">
+          <button type="button" id="filterAllProjectsBtn" class="filter-pill is-active">全部项目 (7)</button>
+          <button type="button" id="filterCoreProjectsBtn" class="filter-pill" hidden>仅看当前方向相关</button>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- Section 4: Technical & Product Skills Matrix -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Capabilities · 专业技能</div>
+          <h2 class="section-title">工程底座与 AI 产品技术栈</h2>
+          <p class="section-desc">按当前浏览的岗位方向自动置顶最相关的能力模块。</p>
+        </div>
+      </div>
+
+      <div id="skillsGrid" class="skills-grid">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- Section 5: Education, Awards & Campus Leadership -->
+    <section id="education" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Education &amp; Honors · 教育与荣誉</div>
+          <h2 class="section-title">教育背景、学科竞赛与学生工作</h2>
+        </div>
+      </div>
+
+      <div class="edu-awards-grid">
+        <div class="bento-card">
+          <h3 class="bento-title">教育背景与资格证书</h3>
+          <div class="edu-school">华南师范大学（211 / 双一流）</div>
+          <div class="edu-detail">人工智能学院 · 软件工程 · 本科在读（2024.09 – 2028.06）</div>
+          <div class="cert-list">
+            <div class="cert-row">
+              <span>全国计算机技术与软件专业技术资格</span>
+              <strong class="mono">软件设计师（中级）</strong>
+            </div>
+            <div class="cert-row">
+              <span>大学英语四级 / 六级</span>
+              <strong class="mono">CET-4 603 ｜ CET-6 526</strong>
+            </div>
+            <div class="cert-row">
+              <span>学生工作（2024.09 – 2026.06）</span>
+              <strong>软工二班班长 · 学院宣传部部长</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <h3 class="bento-title">竞赛获奖与科研立项</h3>
+          <div class="award-list">
+            <div class="award-item">
+              <span class="award-name">中国机器人及人工智能大赛（2026）</span>
+              <span class="award-rank">全国三等奖 · 广东省一等奖</span>
+            </div>
+            <div class="award-item">
+              <span class="award-name">全国大学生数学建模竞赛（2025）</span>
+              <span class="award-rank">广东省一等奖</span>
+            </div>
+            <div class="award-item">
+              <span class="award-name">全国大学生计算机系统能力大赛 · OS 设计赛（2026）</span>
+              <span class="award-rank">参赛作品 agent-aware</span>
+            </div>
+            <div class="award-item">
+              <span class="award-name">大学生创新创业训练计划</span>
+              <span class="award-rank">省级立项</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Coastal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-motto">
+        <span>☀️ 🌊 🏖️</span>
+        <span>梁朗浩 · 2028 届 · 心向暖阳与蔚蓝大海，专注构建可靠、有温度的系统与产品</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/TokaiTeio666" target="_blank" rel="noopener noreferrer">GitHub @TokaiTeio666</a>
+        <a href="https://github.com/TokaiTeio666/resume" target="_blank" rel="noopener noreferrer">简历仓库源码</a>
+        <a id="footerEmailLink" href="#resumes">联系邮箱</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- High-DPI Dual-Page Resume Reader Modal -->
+  <div id="resumeModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="定制简历在线高清预览">
+    <div class="modal-toolbar">
+      <div id="modalResumeTabs" class="modal-tabs">
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="modal-actions">
+        <div class="zoom-controls" aria-label="缩放控制">
+          <button type="button" id="zoomOutBtn" class="zoom-btn" title="缩小">−</button>
+          <span id="modalZoomLabel" class="zoom-label">100%</span>
+          <button type="button" id="zoomInBtn" class="zoom-btn" title="放大">+</button>
+        </div>
+
+        <a id="modalOpenPdfBtn" class="btn-secondary" href="#" target="_blank" rel="noopener noreferrer">原版 PDF ↗</a>
+        <a id="modalDownloadPdfBtn" class="btn-primary" href="#" download>下载 PDF</a>
+        <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="关闭预览">✕ 关闭</button>
+      </div>
+    </div>
+
+    <div id="modalViewport" class="modal-viewport">
+      <!-- Pages rendered by app.js -->
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

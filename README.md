@@ -2,6 +2,8 @@
 
 求职方向：AI Agent & FDE / AI Infra（推理平台与检索系统）/ AI 产品经理 / 后端全栈开发实习（2028 届）
 
+在线展示主页（GitHub Pages）：<https://tokaiteio666.github.io/resume/>（支持按岗位视角切换：`#agent` · `#infra` · `#pm` · `#backend`，内置免下载双页高清阅读器）
+
 | 岗位方向 | 文件 | 核心项目与侧重点 |
 | --- | --- | --- |
 | **AI Agent / AI FDE**（2 页） | `梁朗浩-AI-Agent与FDE实习-2026.12.31.pdf` | 影石（Multi-Agent 路由拆解 + Human-in-the-Loop 写护栏 + LangSmith 五维门禁）+ 小红书（AI 证据协议重构 + 智能客服）+ **mylife**（多租户 RRF 混合检索 + 引用闭包 + G0–G9 门禁 + PG FORCE RLS）+ **codepilot-agent**（Redis Stream 接入 + 两阶段原子 Patch + 中断审批 + 动态模型路由） |

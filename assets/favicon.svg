@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="skySea" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E6FD3"/>
+      <stop offset="62%" stop-color="#0A4F9C"/>
+      <stop offset="100%" stop-color="#08346B"/>
+    </linearGradient>
+    <linearGradient id="sunGold" x1="32" y1="12" x2="32" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#skySea)"/>
+  <!-- Rising Sun -->
+  <circle cx="32" cy="28" r="12.5" fill="url(#sunGold)"/>
+  <circle cx="32" cy="28" r="16.5" stroke="#FDE68A" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Ocean Horizon Waves & Warm Sand Base -->
+  <path d="M0 40.5C9 36.5 17 43.5 26 39.8C35 36.1 43 43.2 52 39.5C57 37.5 61 38.2 64 39.8V64H0V40.5Z" fill="#188AE2"/>
+  <path d="M0 47.5C10 44.2 19 50.2 29 47C39 43.8 48 49.8 58 46.8C60.5 46 62.5 46.2 64 46.8V64H0V47.5Z" fill="#0B57A4"/>
+  <path d="M0 54.5C14 51.8 26 56.5 40 54.2C50 52.5 58 54.5 64 55.5V64H0V54.5Z" fill="#F6E6C8"/>
+</svg>
